@@ -2,6 +2,15 @@
 
 All deviations from the PRD are recorded here, with the reason.
 
+## 1.1.0 — Report made beginner-friendly (2026-12-08)
+
+- **Research report rewritten in plain language** (39 pages): a glossary of key terms, an "In simple
+  words" box at the start of every chapter, and simpler explanations under every figure. All
+  analyses, tables, figures and numbers are unchanged.
+- **Navigation:** clickable List of Figures and List of Tables after the Contents; captions use
+  Word's automatic numbering and in-text references ("Table 15", "Figure 9") are generated, so
+  they always match. Author line added to the title page.
+
 ## 1.0.0 — Portfolio release (2026-11-16)
 
 - **Research report** (`reports/research/`): 34-page Word/PDF report covering literature review,

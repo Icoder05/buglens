@@ -93,8 +93,8 @@ S7/S8 only reorder the top 10, so their Acc@10 equals that of their input.*
 - In 15 of 20 analysed failures the issue describes a symptom while the fix is in a different, often
   lower-level, module.
 
-Full analysis: [research report](reports/research/BugLens_Research_Report.pdf) (34 pages, 17 figures,
-19 tables) and [results.md](reports/results.md).
+Full analysis: [research report](reports/research/BugLens_Research_Report.pdf) (39 pages, 17 figures,
+20 tables) and [results.md](reports/results.md).
 
 ## How it works
 

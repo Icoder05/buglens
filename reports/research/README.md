@@ -2,7 +2,7 @@
 
 | File | What it is |
 | --- | --- |
-| `BugLens_Research_Report.docx` | The research report (34 pages, 17 figures, 19 tables). Editable in Word. |
+| `BugLens_Research_Report.docx` | The research report (39 pages, 17 figures, 20 tables; beginner glossary, "In simple words" boxes, clickable lists of figures and tables). Editable in Word. |
 | `BugLens_Research_Report.pdf` | PDF copy of the report. |
 | `BugLens_Research_Analysis.xlsx` | Companion workbook: raw data, every calculation as an Excel formula, native charts, dashboard. |
 | `figures/` | The 17 report figures (PNG, 220 dpi). |
